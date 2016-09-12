@@ -1,8 +1,8 @@
 Welcome to the JavaPackages wiki!
 
-Este laboratorio muestra los 4 niveles de visibilidad de Java:
+This practice shows the 4 levels of visibility in Java:
 
 * public
 * protected
-* sin modificador
+* no modifier (sin modificador)
 * private
